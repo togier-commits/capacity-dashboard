@@ -1,0 +1,10 @@
+# TANDA API
+TANDA_ACCESS_TOKEN=your_tanda_token_here
+
+# Salesforce API
+SF_USERNAME=your_salesforce_username
+SF_PASSWORD=your_salesforce_password
+SF_SECURITY_TOKEN=your_security_token
+SF_CLIENT_ID=your_connected_app_client_id
+SF_CLIENT_SECRET=your_connected_app_client_secret
+SF_LOGIN_URL=https://login.salesforce.com

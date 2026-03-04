@@ -1,0 +1,19 @@
+name = "capacity-dashboard"
+main = "src/index.ts"
+compatibility_date = "2024-02-08"
+compatibility_flags = ["nodejs_compat"]
+
+# D1 Database
+[[d1_databases]]
+binding = "DB"
+database_name = "capacity-db"
+database_id = "f8b87d28-9ee5-4db6-bd52-3bca2aded77c"
+migrations_dir = "migrations"
+
+# Cron triggers for daily sync
+[triggers]
+crons = ["0 6 * * *"]  # 6am UTC daily
+
+# Environment variables (secrets set via wrangler secret)
+[vars]
+ENVIRONMENT = "production"
